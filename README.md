@@ -22,18 +22,18 @@
 
 </div>
 
-## 🖥 实机渲染（v2.1.5 界面 · 小米官方 Vela QEMU 模拟器实拍 · Redmi Watch 5 432×514）
+## 🖥 实机渲染（v2.1.5 界面 · 小米官方 Vela QEMU 模拟器实拍 · 手环 9/10 Pro 336×480）
 
-| 首页（游客态） | 我的仓库（已登录） | 趋势（实时榜单） |
+| 首页（已登录） | 我的仓库 | 搜索仓库 |
 |:---:|:---:|:---:|
-| ![游客态](promo/rw5-home-guest.png) | ![我的仓库](promo/rw5-repos.png) | ![趋势](promo/rw5-trending.png) |
+| ![首页](promo/pro-home-login.png) | ![我的仓库](promo/pro-repos.png) | ![搜索](promo/pro-search.png) |
 
-| 设置 · 已登录 | 免打字登录 | 搜索仓库 |
-|:---:|:---:|:---:|
-| ![设置](promo/rw5-settings-login.png) | ![登录](promo/rw5-login-devicecode.png) | ![搜索](promo/rw5-search.png) |
+| 设置 · 已登录 | 免打字登录 |
+|:---:|:---:|
+| ![设置](promo/pro-settings-login.png) | ![登录](promo/pro-login-devicecode.png) |
 
 > 首图以 BandQQ 官方宣传图为底版最小改编：仅替换品牌文字与右侧设备——白色手环 11 与黑色手环 9 Pro 为小米官方模板渲染图（屏显本应用实机界面，首页登录态）；背景渐变/辉光/版式与原版 1:1 对位。
-> 实机渲染行：全部取自 v2.1.5/46 release 包在 vela-watch-5.0 镜像上的原生渲染，无 mock、无 PS；游客态与趋势页跑真实网络（API 余量为实时匿名配额、榜单为实时 GitHub Trending），「我的仓库」与设置页为真实登录态（Token 仅显示末四位）。
+> 实机渲染行：全部取自 v2.1.5/46 release 包 **band-pro 分支** 在 vela-watch-5.0 镜像上的原生渲染（336×480，designWidth 336），无 mock、无 PS；登录态为真实 Token（仅显示末四位），API 余量为实时值。Redmi Watch 5（432×514）版本见 `promo/rw5-*.png`。
 
 ## 📲 下载 v2.1.2（四分支机型版 · versionCode 42 全线一致）
 
